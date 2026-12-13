@@ -1,3 +1,0 @@
-until=2027-12-13
-computer=DESKTOP-RGI2JO3
-user=Admin
