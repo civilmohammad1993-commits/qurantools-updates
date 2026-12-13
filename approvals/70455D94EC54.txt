@@ -1,0 +1,3 @@
+until=2027-12-13
+computer=DESKTOP-4ABU54R
+user=Admin
