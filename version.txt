@@ -1,4 +1,4 @@
-version=7.7
+version=8.2
 min=7.7
-sha256=8112050C40B3E4A52F95BC04F42EDA2490E995C11C1656F2B965351A9F2619E5
-notes=Security update - required.
+sha256=C07B4DBA42D8FDA3F2E1F879C339F18741D5F34181C544AF53A2179EDFA5214D
+notes=Device code now also uses the computer's hardware ids: every computer needs its own activation, even with a copied Windows
