@@ -1,3 +1,0 @@
-until=2027-12-12
-computer=DESKTOP-I08S4FV
-user=SA
