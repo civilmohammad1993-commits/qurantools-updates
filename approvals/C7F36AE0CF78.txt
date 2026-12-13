@@ -1,0 +1,3 @@
+until=2027-12-13
+computer=DESKTOP-MMJ2M8H
+user=Admin
