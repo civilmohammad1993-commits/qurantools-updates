@@ -1,4 +1,4 @@
-version=8.2
+version=9.2
 min=7.7
-sha256=C07B4DBA42D8FDA3F2E1F879C339F18741D5F34181C544AF53A2179EDFA5214D
-notes=Device code now also uses the computer's hardware ids: every computer needs its own activation, even with a copied Windows
+sha256=A0C6FA7F298D0ECE6B199A1A82B2DFE6DF0609F260174930FDED061509A90184
+notes=ETABS: L-column walls now end at one corner point like other walls; a column-wall inside a thicker wall is dropped (the bigger wall stays).
