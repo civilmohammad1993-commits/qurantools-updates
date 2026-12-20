@@ -1,4 +1,4 @@
-version=9.2
+version=12.4
 min=7.7
-sha256=A0C6FA7F298D0ECE6B199A1A82B2DFE6DF0609F260174930FDED061509A90184
-notes=ETABS: L-column walls now end at one corner point like other walls; a column-wall inside a thicker wall is dropped (the bigger wall stays).
+sha256=86FBD5A404B426D5F33E0D2EB00B76248DBA7B2AA9B04764CBDEF18B20E40E00
+notes=Bar labels: each attribute goes back to its own layer from the block (the text is yellow again).
