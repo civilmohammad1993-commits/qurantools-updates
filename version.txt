@@ -1,4 +1,4 @@
-version=13.5
+version=13.6
 min=7.7
-sha256=2D6C5966ED1C24B84708478386AFD6B2311D967A78119B7A29A39F06F722546F
-notes=Free month: one password for everybody until 22-1-2027 (internet date), stop switch promo.txt on GitHub.
+sha256=EBA4DEE44D9DECC5ACBDCEADDAAC6442E69DD380F12EC7CE2ED1D1BFF5361052
+notes=No intro at start. Free month password starts with QURAN.
