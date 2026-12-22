@@ -1,4 +1,4 @@
-version=12.4
+version=13.5
 min=7.7
-sha256=86FBD5A404B426D5F33E0D2EB00B76248DBA7B2AA9B04764CBDEF18B20E40E00
-notes=Bar labels: each attribute goes back to its own layer from the block (the text is yellow again).
+sha256=2D6C5966ED1C24B84708478386AFD6B2311D967A78119B7A29A39F06F722546F
+notes=Free month: one password for everybody until 22-1-2027 (internet date), stop switch promo.txt on GitHub.
